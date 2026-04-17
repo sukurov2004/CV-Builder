@@ -332,6 +332,7 @@
   align-items: center;
   gap: 6px;
   margin-bottom: 6px;
+  flex-wrap: wrap;
 }
 
 .expCompany {
@@ -414,4 +415,18 @@
   right: 20px;
   display: flex;
   gap: 10px;
+}
+
+.contactText,
+.expDesc,
+.summary,
+.eduDegree,
+.eduSchool,
+.cvName,
+.langName,
+.expCompany,
+.expRole {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
